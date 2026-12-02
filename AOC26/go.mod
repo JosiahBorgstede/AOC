@@ -1,0 +1,3 @@
+module josiah/aoc26
+
+go 1.26.4
