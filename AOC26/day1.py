@@ -1,4 +1,4 @@
-f = open("input1.txt", "r")
+f = open("Inputs/input1.txt", "r")
 
 counts = {}
 for line in f:

@@ -8,7 +8,7 @@ import (
 )
 
 func main() {
-	file, err := os.Open("./day4/input4_1.txt")
+	file, err := os.Open("./Inputs/input4_1.txt")
 	if err != nil {
 		log.Fatal(err)
 	}

@@ -15,7 +15,7 @@ func main() {
 	var cur_point byte = 'r'
 	sum := 0 // how far we have moved
 
-	data, err := os.ReadFile("day2/input2.txt")
+	data, err := os.ReadFile("Inputs/input2.txt")
 	if err != nil {
 		log.Fatal(err)
 	}
